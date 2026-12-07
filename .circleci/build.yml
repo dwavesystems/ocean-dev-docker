@@ -247,6 +247,7 @@ workflows:
                 "dockerfiles/9/python3.12/trixie",
                 "dockerfiles/9/python3.13/trixie",
                 "dockerfiles/9/python3.14/trixie",
+                "dockerfiles/9/python3.15/trixie",
               ]
           filters: &off-master
             branches:
@@ -271,6 +272,7 @@ workflows:
                 "dockerfiles/9/python3.12/windowsservercore",
                 "dockerfiles/9/python3.13/windowsservercore",
                 "dockerfiles/9/python3.14/windowsservercore",
+                "dockerfiles/9/python3.15/windowsservercore",
               ]
           filters: *off-master
           context: *ctx-staging
